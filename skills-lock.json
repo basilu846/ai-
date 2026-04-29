@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "skills": {
+    "accessibility": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "computedHash": "075465dbf841875597a95f3cc43d80e34149bc7332c885c0c15eee346ca686c2"
+    },
+    "agent-eval": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "computedHash": "db8d81556351de0edbebbebed62fc987cfa7e2ea3ebec084959523bb8b9636dd"
+    }
+  }
+}

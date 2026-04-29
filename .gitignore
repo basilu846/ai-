@@ -1,0 +1,108 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.env
+.venv
+
+# 后端特定
+backend/venv/
+backend/__pycache__/
+backend/app/__pycache__/
+backend/uploads/
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+
+# 前端
+frontend/node_modules/
+frontend/dist/
+frontend/.output/
+frontend/.nuxt/
+frontend/.vite/
+frontend/*.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# 构建文件
+dist/
+build/
+*.spec
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# 日志文件
+*.log
+logs/
+backend/logs/
+
+# 操作系统
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+[Tt]humbs.db
+
+# 配置文件（包含密钥）
+*.env
+*.env.local
+*.env.development
+*.env.production
+*.pem
+*.key
+secrets/
+config/local.py
+
+# 数据库
+*.db
+*.sqlite
+*.sqlite3
+*.sql.gz
+*.sql.zip
+
+# 临时文件
+tmp/
+temp/
+*.tmp
+*.bak
+*.cache
+
+# 测试覆盖率
+.coverage
+htmlcov/
+.pytest_cache/
+coverage/
+
+# AI 编码工具配置
+.agents/
+.augment/
+.claude/
+.codebuddy/
+.qwen/
+.trae/
+everything-claude-code/
+
+# 其他
+*.bat
+启动.bat
+停止.bat
+重置密码.bat
+
+# 依赖目录
+node_modules/
+vendor/
